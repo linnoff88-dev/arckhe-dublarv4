@@ -1,3 +1,5 @@
+[![arckhe-dublarv4 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-dublarv4/)
+
 # Dublar v5
 
 Pipeline completo de dublagem automatica de videos com IA. Transcreve, traduz e dubla videos de qualquer idioma usando modelos de IA locais e na nuvem. Inclui interface web com monitor em tempo real e suporte GPU via Docker.
@@ -5,28 +7,28 @@ Pipeline completo de dublagem automatica de videos com IA. Transcreve, traduz e 
 ## Arquitetura
 
 ```
-â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”
-â”‚                    Frontend (Next.js)                     â”‚
-â”‚                    http://localhost:3000                  â”‚
-â”‚  Dashboard | Nova Dublagem | Jobs | Monitor de Progresso â”‚
-â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”¬â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜
-                       â”‚ REST + WebSocket
-â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â–¼â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”
-â”‚                   Backend (FastAPI)                       â”‚
-â”‚                   http://localhost:8000                   â”‚
-â”‚  Job Manager | Model Manager | System Monitor | WebSocketâ”‚
-â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”¬â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜
-                       â”‚ subprocess
-â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â–¼â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”
-â”‚              Pipeline CLI (dublar_pro_v4.py)              â”‚
-â”‚  10 etapas: Download â†’ ASR â†’ Traducao â†’ TTS â†’ Mux       â”‚
-â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”¬â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜
-                       â”‚
-â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â–¼â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”
-â”‚                     Motores de IA                         â”‚
-â”‚  ASR: Whisper, Parakeet    | TTS: Edge, Bark, XTTS, Piperâ”‚
-â”‚  Traducao: M2M100, Ollama  | Sync: smart, fit, pad, extendâ”‚
-â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜
+┌─────────────────────────────────────────────────────────┐
+│                    Frontend (Next.js)                     │
+│                    http://localhost:3000                  │
+│  Dashboard | Nova Dublagem | Jobs | Monitor de Progresso │
+└──────────────────────┬──────────────────────────────────┘
+                       │ REST + WebSocket
+┌──────────────────────▼──────────────────────────────────┐
+│                   Backend (FastAPI)                       │
+│                   http://localhost:8000                   │
+│  Job Manager | Model Manager | System Monitor | WebSocket│
+└──────────────────────┬──────────────────────────────────┘
+                       │ subprocess
+┌──────────────────────▼──────────────────────────────────┐
+│              Pipeline CLI (dublar_pro_v4.py)              │
+│  10 etapas: Download → ASR → Traducao → TTS → Mux       │
+└──────────────────────┬──────────────────────────────────┘
+                       │
+┌──────────────────────▼──────────────────────────────────┐
+│                     Motores de IA                         │
+│  ASR: Whisper, Parakeet    | TTS: Edge, Bark, XTTS, Piper│
+│  Traducao: M2M100, Ollama  | Sync: smart, fit, pad, extend│
+└─────────────────────────────────────────────────────────┘
 ```
 
 ## Pipeline - 10 Etapas
@@ -234,40 +236,40 @@ python dublar_pro_v4.py --in video.mp4 --tgt pt --qualidade maximo
 
 ```
 dublarv5/
-â”œâ”€â”€ dublar_pro_v4.py          # Pipeline principal (3000+ linhas)
-â”œâ”€â”€ dublar-pro.sh             # Wrapper CLI
-â”œâ”€â”€ dublar-gpu.sh             # Wrapper CLI com Docker GPU
-â”œâ”€â”€ baixar-e-cortar.sh        # Utilitario: download + corte de video
-â”œâ”€â”€ requirements.txt          # Dependencias Python do pipeline
-â”‚
-â”œâ”€â”€ Dockerfile                # Container GPU para pipeline CLI
-â”œâ”€â”€ Dockerfile.api            # Container GPU para backend API
-â”œâ”€â”€ docker-compose.yml        # Orquestracao completa
-â”‚
-â”œâ”€â”€ api/                      # Backend FastAPI
-â”‚   â”œâ”€â”€ server.py             # Endpoints REST + WebSocket
-â”‚   â”œâ”€â”€ job_manager.py        # Gerenciador de jobs e fila
-â”‚   â”œâ”€â”€ model_manager.py      # Opcoes de modelos, vozes, idiomas
-â”‚   â”œâ”€â”€ system_monitor.py     # Monitor GPU/CPU/RAM/disco
-â”‚   â””â”€â”€ requirements.txt      # Dependencias do backend
-â”‚
-â”œâ”€â”€ web/                      # Frontend Next.js 16
-â”‚   â”œâ”€â”€ package.json
-â”‚   â”œâ”€â”€ next.config.ts        # Config com proxy API
-â”‚   â”œâ”€â”€ Dockerfile
-â”‚   â””â”€â”€ src/
-â”‚       â”œâ”€â”€ app/
-â”‚       â”‚   â”œâ”€â”€ layout.tsx    # Layout principal (nav, tema escuro)
-â”‚       â”‚   â”œâ”€â”€ page.tsx      # Dashboard
-â”‚       â”‚   â”œâ”€â”€ new/page.tsx  # Formulario nova dublagem
-â”‚       â”‚   â””â”€â”€ jobs/
-â”‚       â”‚       â”œâ”€â”€ page.tsx  # Lista de jobs
-â”‚       â”‚       â””â”€â”€ [id]/page.tsx  # Detalhe + progresso
-â”‚       â””â”€â”€ lib/
-â”‚           â””â”€â”€ api.ts        # Client API (fetch + WebSocket)
-â”‚
-â”œâ”€â”€ dub_work/                 # Arquivos temporarios (gitignored)
-â””â”€â”€ dublado/                  # Videos finais (gitignored)
+├── dublar_pro_v4.py          # Pipeline principal (3000+ linhas)
+├── dublar-pro.sh             # Wrapper CLI
+├── dublar-gpu.sh             # Wrapper CLI com Docker GPU
+├── baixar-e-cortar.sh        # Utilitario: download + corte de video
+├── requirements.txt          # Dependencias Python do pipeline
+│
+├── Dockerfile                # Container GPU para pipeline CLI
+├── Dockerfile.api            # Container GPU para backend API
+├── docker-compose.yml        # Orquestracao completa
+│
+├── api/                      # Backend FastAPI
+│   ├── server.py             # Endpoints REST + WebSocket
+│   ├── job_manager.py        # Gerenciador de jobs e fila
+│   ├── model_manager.py      # Opcoes de modelos, vozes, idiomas
+│   ├── system_monitor.py     # Monitor GPU/CPU/RAM/disco
+│   └── requirements.txt      # Dependencias do backend
+│
+├── web/                      # Frontend Next.js 16
+│   ├── package.json
+│   ├── next.config.ts        # Config com proxy API
+│   ├── Dockerfile
+│   └── src/
+│       ├── app/
+│       │   ├── layout.tsx    # Layout principal (nav, tema escuro)
+│       │   ├── page.tsx      # Dashboard
+│       │   ├── new/page.tsx  # Formulario nova dublagem
+│       │   └── jobs/
+│       │       ├── page.tsx  # Lista de jobs
+│       │       └── [id]/page.tsx  # Detalhe + progresso
+│       └── lib/
+│           └── api.ts        # Client API (fetch + WebSocket)
+│
+├── dub_work/                 # Arquivos temporarios (gitignored)
+└── dublado/                  # Videos finais (gitignored)
 ```
 
 ## Docker GPU - Notas ARM64
@@ -315,7 +317,3 @@ curl http://localhost:11434/api/tags
 | CPU | ARM64 - 20 cores Cortex-X925/A725 |
 | RAM | 119 GB |
 | OS | Ubuntu 24.04 LTS |
-
----
-
-Projeto adaptado da comunidade ARCKHÉ TDS - ARCKHÉe
