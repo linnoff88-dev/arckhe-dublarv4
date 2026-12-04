@@ -1,46 +1,35 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>arckhe-dublarv4 — ARCKHÉ AI</title>
-<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-dublarv4/capa/favicon.ico" type="image/x-icon">
-<style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
-.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:3rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
-.hero h1{font-size:2.3rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-.hero p{color:#AA85B1;margin:1rem auto;max-width:700px}
-.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
-.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
-.nav a:hover{border-color:#6C67BD;color:#6C67BD}
-.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}
-.wrap h2{color:#6C67BD;font-size:1.3rem;margin:1.8rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
-.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
-.wrap p{margin:.8rem 0}
-.wrap strong{color:#AA85B1}
-.wrap a{color:#697B93}
-.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.3rem}
-.wrap li{margin:.4rem 0}
-pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
-code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
-th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
-td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
-img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}
-.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
-.rodape a{color:#697B93}
-</style>
-</head>
-<body>
-<div class="hero"><h1>arckhe-dublarv4</h1><p>Pipeline completo de dublagem automatica de videos com IA. Transcreve, traduz e dubla videos de qualquer idioma usando modelos de IA locais e na nuvem. Inclui interface web com monitor em tempo real e suporte GPU via ...</p></div>
-<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-dublarv4/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-dublarv4/guia/">Guia</a></div>
-<div class="wrap">
-<p><a href="capa/capa.png">![arckhe-dublarv4 — ARCKHÉ AI</a>](https://linnoff88-dev.github.io/arckhe-dublarv4/)</p>
-<h1>Dublar v5</h1>
-<p>Pipeline completo de dublagem automatica de videos com IA. Transcreve, traduz e dubla videos de qualquer idioma usando modelos de IA locais e na nuvem. Inclui interface web com monitor em tempo real e suporte GPU via Docker.</p>
-<h2>Arquitetura</h2>
-<pre>
+<!DOCTYPE html> <html lang="pt-BR"> <head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <title>arckhe-dublarv4 — ARCKHÉ AI</title> <link rel="icon" href="https://linnoff88-dev.github.io/arckhe-dublarv4/capa/favicon.ico" type="image/x-icon"> <style>*{box-sizing:border-box;margin:0;padding:0}body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0,#0a0a14 70%);padding:3rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}.hero h1{font-size:2.3rem;background:linear-gradient(135deg,#6c67bd,#697b93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}.hero p{color:#aa85b1;margin:1rem auto;max-width:700px}.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}.nav a{color:#697b93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}.nav a:hover{border-color:#6c67bd;color:#6c67bd}.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}.wrap h2{color:#6c67bd;font-size:1.3rem;margin:1.8rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}.wrap h3{color:#aa85b1;font-size:1.05rem;margin:1rem 0 .5rem}.wrap p{margin:.8rem 0}.wrap strong{color:#aa85b1}.wrap a{color:#697b93}.wrap ol,.wrap ul{margin:.8rem 0 .8rem 1.3rem}.wrap li{margin:.4rem 0}pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#aa85b1;font-size:.9em}table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}th{background:#14141f;color:#6c67bd;text-align:left;padding:.6rem;border:1px solid #26263a}td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}.rodape a{color:#697b93}/* arckhe-reading-controls */html[data-theme=papel] body{background:#F6F1E7;color:#2A2620}html[data-theme=sepia] body{background:#ECE0C9;color:#43331F}html[data-theme=escuro] body{background:#0E0D14;color:#ECE6D9}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-font=serif] body{font-family:var(--serif,Georgia,"Times New Roman",serif)}html[data-font=sans] body{font-family:var(--sans,system-ui,Segoe UI,Roboto,sans-serif)}html[data-line-width="62"],html[data-line-width=estreito] main,html[data-line-width="62"] .wrap,html[data-line-width="62"] .container,html[data-line-width="62"] .content{max-width:54ch;margin-left:auto;margin-right:auto}html[data-line-width="70"],html[data-line-width=largo] main,html[data-line-width="70"] .wrap,html[data-line-width="70"] .container,html[data-line-width="70"] .content{max-width:78ch;margin-left:auto;margin-right:auto}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style> </head> <body> <div class="hero"><h1>arckhe-dublarv4</h1><p>Pipeline completo de dublagem automatica de videos com IA. Transcreve, traduz e dubla videos de qualquer idioma usando modelos de IA locais e na nuvem. Inclui interface web com monitor em tempo real e suporte GPU via ...</p></div> <div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-dublarv4/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-dublarv4/guia/">Guia</a></div> <div class="wrap"> <p><a href="capa/capa.png">![arckhe-dublarv4 — ARCKHÉ AI</a>](https://linnoff88-dev.github.io/arckhe-dublarv4/)</p> <h1>Dublar v5</h1> <p>Pipeline completo de dublagem automatica de videos com IA. Transcreve, traduz e dubla videos de qualquer idioma usando modelos de IA locais e na nuvem. Inclui interface web com monitor em tempo real e suporte GPU via Docker.</p> <h2>Arquitetura</h2> <pre>
 ┌─────────────────────────────────────────────────────────┐
 │                    Frontend (Next.js)                     │
 │                    http://localhost:3000                  │
@@ -63,24 +52,7 @@ img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}
 │  ASR: Whisper, Parakeet    | TTS: Edge, Bark, XTTS, Piper│
 │  Traducao: M2M100, Ollama  | Sync: smart, fit, pad, extend│
 └─────────────────────────────────────────────────────────┘
-</pre>
-<h2>Pipeline - 10 Etapas</h2>
-<table>
-<tr><th>#</th><th>Etapa</th><th>Descricao</th></tr>
-<tr><th>1</th><th>Download</th><th>Baixa video do YouTube (yt-dlp) ou usa arquivo local</th></tr>
-<tr><th>2</th><th>Transcricao (ASR)</th><th>Transcreve audio com Whisper ou Parakeet</th></tr>
-<tr><th>3</th><th>Traducao</th><th>Traduz texto com M2M100 (offline) ou Ollama/LLM</th></tr>
-<tr><th>4</th><th>Split</th><th>Divide traducao em segmentos sincronizados</th></tr>
-<tr><th>5</th><th>TTS</th><th>Gera audio com Edge TTS, Bark, XTTS ou Piper</th></tr>
-<tr><th>6</th><th>Fade</th><th>Aplica fade in/out nos segmentos de audio</th></tr>
-<tr><th>7</th><th>Sincronizacao</th><th>Ajusta timing (smart/fit/pad/extend)</th></tr>
-<tr><th>8</th><th>Concatenacao</th><th>Junta todos os segmentos</th></tr>
-<tr><th>9</th><th>Pos-Processamento</th><th>Normaliza audio, aplica filtros</th></tr>
-<tr><th>10</th><th>Mux</th><th>Combina audio traduzido com video original</th></tr>
-</table>
-<h2>Inicio Rapido</h2>
-<h3>Opcao 1: Local (sem Docker)</h3>
-<pre>
+</pre> <h2>Pipeline - 10 Etapas</h2> <table> <tr><th>#</th><th>Etapa</th><th>Descricao</th></tr> <tr><th>1</th><th>Download</th><th>Baixa video do YouTube (yt-dlp) ou usa arquivo local</th></tr> <tr><th>2</th><th>Transcricao (ASR)</th><th>Transcreve audio com Whisper ou Parakeet</th></tr> <tr><th>3</th><th>Traducao</th><th>Traduz texto com M2M100 (offline) ou Ollama/LLM</th></tr> <tr><th>4</th><th>Split</th><th>Divide traducao em segmentos sincronizados</th></tr> <tr><th>5</th><th>TTS</th><th>Gera audio com Edge TTS, Bark, XTTS ou Piper</th></tr> <tr><th>6</th><th>Fade</th><th>Aplica fade in/out nos segmentos de audio</th></tr> <tr><th>7</th><th>Sincronizacao</th><th>Ajusta timing (smart/fit/pad/extend)</th></tr> <tr><th>8</th><th>Concatenacao</th><th>Junta todos os segmentos</th></tr> <tr><th>9</th><th>Pos-Processamento</th><th>Normaliza audio, aplica filtros</th></tr> <tr><th>10</th><th>Mux</th><th>Combina audio traduzido com video original</th></tr> </table> <h2>Inicio Rapido</h2> <h3>Opcao 1: Local (sem Docker)</h3> <pre>
 # 1. Clonar repositorio
 git clone https://github.com/linnoff88-dev/dublarv5.git
 cd dublarv5
@@ -97,9 +69,7 @@ cd web &amp;&amp; npm install &amp;&amp; npm run dev &amp;
 
 # 5. Abrir no navegador
 # http://localhost:3000
-</pre>
-<h3>Opcao 2: Docker com GPU</h3>
-<pre>
+</pre> <h3>Opcao 2: Docker com GPU</h3> <pre>
 # Build e execucao completa
 docker compose up --build
 
@@ -107,9 +77,7 @@ docker compose up --build
 docker build -f Dockerfile.api -t dublar-api:gpu .
 docker run --gpus all --ipc=host --ulimit memlock=-1 --ulimit stack=67108864 \
   -p 8000:8000 -v ./jobs:/app/jobs dublar-api:gpu
-</pre>
-<h3>Opcao 3: CLI direto</h3>
-<pre>
+</pre> <h3>Opcao 3: CLI direto</h3> <pre>
 # CPU (venv local)
 python dublar_pro_v4.py --in video.mp4 --tgt pt --tts edge
 
@@ -118,66 +86,7 @@ python dublar_pro_v4.py --in video.mp4 --tgt pt --tts edge
 
 # URL do YouTube
 python dublar_pro_v4.py --in &quot;https://youtube.com/watch?v=XXX&quot; --tgt pt
-</pre>
-<h2>Interface Web</h2>
-<h3>Dashboard (`/`)</h3>
-<ul>
-<li>Status do sistema: GPU, CPU, RAM, Ollama</li>
-<li>Jobs em andamento com barra de progresso</li>
-<li>Historico de jobs recentes</li>
-</ul>
-<h3>Nova Dublagem (`/new`)</h3>
-<ul>
-<li><strong>Video</strong>: URL do YouTube ou caminho local</li>
-<li><strong>Idiomas</strong>: Origem (auto-detect) e destino</li>
-<li><strong>Tipo de Conteudo</strong>:</li>
-<li>*Apresentacao/Demo*: sync preciso (video coincide com audio)</li>
-<li>*Palestra/Talking Head*: sync moderado</li>
-<li>*Conteudo Geral*: sync livre, prioriza qualidade</li>
-<li><strong>Motor TTS</strong>: Edge (online), Bark (GPU), XTTS (clone voz), Piper (leve)</li>
-<li><strong>Motor Traducao</strong>: M2M100 (offline) ou Ollama (LLM local)</li>
-<li><strong>Modelo Whisper</strong>: tiny, small, medium, large, large-v3</li>
-<li><strong>Opcoes Avancadas</strong>: sync mode, max stretch, diarizacao, seed</li>
-</ul>
-<h3>Monitor de Progresso (`/jobs/[id]`)</h3>
-<ul>
-<li>Barra de progresso geral com 10 etapas visuais</li>
-<li>Logs em tempo real via WebSocket</li>
-<li>Botao de cancelar</li>
-<li>Player de video + download ao concluir</li>
-</ul>
-<h3>Lista de Jobs (`/jobs`)</h3>
-<ul>
-<li>Filtros: todos, em andamento, concluidos, falhos, na fila</li>
-</ul>
-<h2>API Endpoints</h2>
-<h3>Sistema</h3>
-<table>
-<tr><th>Metodo</th><th>Endpoint</th><th>Descricao</th></tr>
-<tr><th>GET</th><th>`/api/health`</th><th>Health check</th></tr>
-<tr><th>GET</th><th>`/api/system/status`</th><th>Status GPU, CPU, RAM, disco, Ollama</th></tr>
-</table>
-<h3>Modelos</h3>
-<table>
-<tr><th>Metodo</th><th>Endpoint</th><th>Descricao</th></tr>
-<tr><th>GET</th><th>`/api/models/options`</th><th>Todas opcoes: TTS, vozes, Whisper, idiomas</th></tr>
-<tr><th>GET</th><th>`/api/models/ollama`</th><th>Modelos Ollama disponiveis</th></tr>
-<tr><th>POST</th><th>`/api/models/ollama/unload`</th><th>Descarregar modelo (liberar VRAM)</th></tr>
-</table>
-<h3>Jobs</h3>
-<table>
-<tr><th>Metodo</th><th>Endpoint</th><th>Descricao</th></tr>
-<tr><th>POST</th><th>`/api/jobs`</th><th>Criar novo job</th></tr>
-<tr><th>GET</th><th>`/api/jobs`</th><th>Listar jobs</th></tr>
-<tr><th>GET</th><th>`/api/jobs/{id}`</th><th>Status e progresso</th></tr>
-<tr><th>GET</th><th>`/api/jobs/{id}/logs`</th><th>Logs do job</th></tr>
-<tr><th>GET</th><th>`/api/jobs/{id}/download`</th><th>Download video dublado</th></tr>
-<tr><th>GET</th><th>`/api/jobs/{id}/subtitles`</th><th>Download legendas SRT</th></tr>
-<tr><th>DELETE</th><th>`/api/jobs/{id}`</th><th>Cancelar job</th></tr>
-<tr><th>WS</th><th>`/ws/jobs/{id}`</th><th>Progresso em tempo real</th></tr>
-</table>
-<h3>Exemplo: Criar Job via cURL</h3>
-<pre>
+</pre> <h2>Interface Web</h2> <h3>Dashboard (`/`)</h3> <ul> <li>Status do sistema: GPU, CPU, RAM, Ollama</li> <li>Jobs em andamento com barra de progresso</li> <li>Historico de jobs recentes</li> </ul> <h3>Nova Dublagem (`/new`)</h3> <ul> <li><strong>Video</strong>: URL do YouTube ou caminho local</li> <li><strong>Idiomas</strong>: Origem (auto-detect) e destino</li> <li><strong>Tipo de Conteudo</strong>:</li> <li>*Apresentacao/Demo*: sync preciso (video coincide com audio)</li> <li>*Palestra/Talking Head*: sync moderado</li> <li>*Conteudo Geral*: sync livre, prioriza qualidade</li> <li><strong>Motor TTS</strong>: Edge (online), Bark (GPU), XTTS (clone voz), Piper (leve)</li> <li><strong>Motor Traducao</strong>: M2M100 (offline) ou Ollama (LLM local)</li> <li><strong>Modelo Whisper</strong>: tiny, small, medium, large, large-v3</li> <li><strong>Opcoes Avancadas</strong>: sync mode, max stretch, diarizacao, seed</li> </ul> <h3>Monitor de Progresso (`/jobs/[id]`)</h3> <ul> <li>Barra de progresso geral com 10 etapas visuais</li> <li>Logs em tempo real via WebSocket</li> <li>Botao de cancelar</li> <li>Player de video + download ao concluir</li> </ul> <h3>Lista de Jobs (`/jobs`)</h3> <ul> <li>Filtros: todos, em andamento, concluidos, falhos, na fila</li> </ul> <h2>API Endpoints</h2> <h3>Sistema</h3> <table> <tr><th>Metodo</th><th>Endpoint</th><th>Descricao</th></tr> <tr><th>GET</th><th>`/api/health`</th><th>Health check</th></tr> <tr><th>GET</th><th>`/api/system/status`</th><th>Status GPU, CPU, RAM, disco, Ollama</th></tr> </table> <h3>Modelos</h3> <table> <tr><th>Metodo</th><th>Endpoint</th><th>Descricao</th></tr> <tr><th>GET</th><th>`/api/models/options`</th><th>Todas opcoes: TTS, vozes, Whisper, idiomas</th></tr> <tr><th>GET</th><th>`/api/models/ollama`</th><th>Modelos Ollama disponiveis</th></tr> <tr><th>POST</th><th>`/api/models/ollama/unload`</th><th>Descarregar modelo (liberar VRAM)</th></tr> </table> <h3>Jobs</h3> <table> <tr><th>Metodo</th><th>Endpoint</th><th>Descricao</th></tr> <tr><th>POST</th><th>`/api/jobs`</th><th>Criar novo job</th></tr> <tr><th>GET</th><th>`/api/jobs`</th><th>Listar jobs</th></tr> <tr><th>GET</th><th>`/api/jobs/{id}`</th><th>Status e progresso</th></tr> <tr><th>GET</th><th>`/api/jobs/{id}/logs`</th><th>Logs do job</th></tr> <tr><th>GET</th><th>`/api/jobs/{id}/download`</th><th>Download video dublado</th></tr> <tr><th>GET</th><th>`/api/jobs/{id}/subtitles`</th><th>Download legendas SRT</th></tr> <tr><th>DELETE</th><th>`/api/jobs/{id}`</th><th>Cancelar job</th></tr> <tr><th>WS</th><th>`/ws/jobs/{id}`</th><th>Progresso em tempo real</th></tr> </table> <h3>Exemplo: Criar Job via cURL</h3> <pre>
 curl -X POST http://localhost:8000/api/jobs \
   -H &quot;Content-Type: application/json&quot; \
   -d &#x27;{
@@ -189,39 +98,7 @@ curl -X POST http://localhost:8000/api/jobs \
     &quot;sync_mode&quot;: &quot;smart&quot;,
     &quot;content_type&quot;: &quot;palestra&quot;
   }&#x27;
-</pre>
-<h2>Configuracao</h2>
-<h3>Variaveis de Ambiente</h3>
-<table>
-<tr><th>Variavel</th><th>Padrao</th><th>Descricao</th></tr>
-<tr><th>`NEXT_PUBLIC_API_URL`</th><th>`http://localhost:8000`</th><th>URL do backend para o frontend</th></tr>
-<tr><th>`OLLAMA_HOST`</th><th>`http://localhost:11434`</th><th>URL do servidor Ollama</th></tr>
-</table>
-<h3>Presets por Tipo de Conteudo</h3>
-<table>
-<tr><th>Tipo</th><th>Sync</th><th>Max Stretch</th><th>Uso</th></tr>
-<tr><th>Apresentacao</th><th>smart</th><th>1.15x</th><th>Demos, screencasts, tutoriais</th></tr>
-<tr><th>Palestra</th><th>smart</th><th>1.30x</th><th>Vlogs, entrevistas, podcasts</th></tr>
-<tr><th>Geral</th><th>fit</th><th>1.50x</th><th>Documentarios, narracoes</th></tr>
-</table>
-<h3>Motores TTS</h3>
-<table>
-<tr><th>Motor</th><th>GPU</th><th>Internet</th><th>Qualidade</th><th>Velocidade</th></tr>
-<tr><th>Edge TTS</th><th>Nao</th><th>Sim</th><th>Boa</th><th>Rapido</th></tr>
-<tr><th>Bark</th><th>Sim</th><th>Nao</th><th>Alta</th><th>Lento (CPU) / Rapido (GPU)</th></tr>
-<tr><th>XTTS</th><th>Sim</th><th>Nao</th><th>Alta + Clone</th><th>Medio</th></tr>
-<tr><th>Piper</th><th>Nao</th><th>Nao</th><th>Media</th><th>Muito rapido</th></tr>
-</table>
-<h3>Motores de Traducao</h3>
-<table>
-<tr><th>Motor</th><th>GPU</th><th>Internet</th><th>Qualidade</th></tr>
-<tr><th>M2M100 (418M)</th><th>Opcional</th><th>Nao</th><th>Boa</th></tr>
-<tr><th>M2M100 (1.2B)</th><th>Recomendado</th><th>Nao</th><th>Muito boa</th></tr>
-<tr><th>Ollama (qwen2.5:14b)</th><th>Sim</th><th>Nao</th><th>Excelente</th></tr>
-<tr><th>Ollama (qwen2.5:72b)</th><th>Sim</th><th>Nao</th><th>Maxima</th></tr>
-</table>
-<h2>Presets de Qualidade (CLI)</h2>
-<pre>
+</pre> <h2>Configuracao</h2> <h3>Variaveis de Ambiente</h3> <table> <tr><th>Variavel</th><th>Padrao</th><th>Descricao</th></tr> <tr><th>`NEXT_PUBLIC_API_URL`</th><th>`http://localhost:8000`</th><th>URL do backend para o frontend</th></tr> <tr><th>`OLLAMA_HOST`</th><th>`http://localhost:11434`</th><th>URL do servidor Ollama</th></tr> </table> <h3>Presets por Tipo de Conteudo</h3> <table> <tr><th>Tipo</th><th>Sync</th><th>Max Stretch</th><th>Uso</th></tr> <tr><th>Apresentacao</th><th>smart</th><th>1.15x</th><th>Demos, screencasts, tutoriais</th></tr> <tr><th>Palestra</th><th>smart</th><th>1.30x</th><th>Vlogs, entrevistas, podcasts</th></tr> <tr><th>Geral</th><th>fit</th><th>1.50x</th><th>Documentarios, narracoes</th></tr> </table> <h3>Motores TTS</h3> <table> <tr><th>Motor</th><th>GPU</th><th>Internet</th><th>Qualidade</th><th>Velocidade</th></tr> <tr><th>Edge TTS</th><th>Nao</th><th>Sim</th><th>Boa</th><th>Rapido</th></tr> <tr><th>Bark</th><th>Sim</th><th>Nao</th><th>Alta</th><th>Lento (CPU) / Rapido (GPU)</th></tr> <tr><th>XTTS</th><th>Sim</th><th>Nao</th><th>Alta + Clone</th><th>Medio</th></tr> <tr><th>Piper</th><th>Nao</th><th>Nao</th><th>Media</th><th>Muito rapido</th></tr> </table> <h3>Motores de Traducao</h3> <table> <tr><th>Motor</th><th>GPU</th><th>Internet</th><th>Qualidade</th></tr> <tr><th>M2M100 (418M)</th><th>Opcional</th><th>Nao</th><th>Boa</th></tr> <tr><th>M2M100 (1.2B)</th><th>Recomendado</th><th>Nao</th><th>Muito boa</th></tr> <tr><th>Ollama (qwen2.5:14b)</th><th>Sim</th><th>Nao</th><th>Excelente</th></tr> <tr><th>Ollama (qwen2.5:72b)</th><th>Sim</th><th>Nao</th><th>Maxima</th></tr> </table> <h2>Presets de Qualidade (CLI)</h2> <pre>
 # Rapido (Edge + M2M100 + Whisper small)
 python dublar_pro_v4.py --in video.mp4 --tgt pt --qualidade rapido
 
@@ -230,27 +107,7 @@ python dublar_pro_v4.py --in video.mp4 --tgt pt --qualidade balanceado
 
 # Maximo (Ollama + Whisper large + diarizacao)
 python dublar_pro_v4.py --in video.mp4 --tgt pt --qualidade maximo
-</pre>
-<h2>Parametros CLI</h2>
-<table>
-<tr><th>Parametro</th><th>Descricao</th><th>Default</th></tr>
-<tr><th>`--in`</th><th>Video ou URL YouTube</th><th>obrigatorio</th></tr>
-<tr><th>`--src`</th><th>Idioma origem</th><th>auto-detectar</th></tr>
-<tr><th>`--tgt`</th><th>Idioma destino</th><th>obrigatorio</th></tr>
-<tr><th>`--tts`</th><th>edge, bark, piper, xtts</th><th>edge</th></tr>
-<tr><th>`--tradutor`</th><th>m2m100, ollama</th><th>m2m100</th></tr>
-<tr><th>`--modelo`</th><th>Modelo Ollama</th><th>qwen2.5:14b</th></tr>
-<tr><th>`--sync`</th><th>none, fit, pad, smart, extend</th><th>smart</th></tr>
-<tr><th>`--whisper-model`</th><th>tiny, small, medium, large, large-v3</th><th>medium</th></tr>
-<tr><th>`--qualidade`</th><th>rapido, balanceado, maximo</th><th>balanceado</th></tr>
-<tr><th>`--voice`</th><th>Voz TTS especifica</th><th>padrao do motor</th></tr>
-<tr><th>`--diarize`</th><th>Detectar multiplos falantes</th><th>desativado</th></tr>
-<tr><th>`--clonar-voz`</th><th>Clonar voz original (XTTS)</th><th>desativado</th></tr>
-<tr><th>`--seed`</th><th>Seed para reproducibilidade</th><th>42</th></tr>
-<tr><th>`--maxstretch`</th><th>Max stretch do audio</th><th>1.3</th></tr>
-</table>
-<h2>Estrutura do Projeto</h2>
-<pre>
+</pre> <h2>Parametros CLI</h2> <table> <tr><th>Parametro</th><th>Descricao</th><th>Default</th></tr> <tr><th>`--in`</th><th>Video ou URL YouTube</th><th>obrigatorio</th></tr> <tr><th>`--src`</th><th>Idioma origem</th><th>auto-detectar</th></tr> <tr><th>`--tgt`</th><th>Idioma destino</th><th>obrigatorio</th></tr> <tr><th>`--tts`</th><th>edge, bark, piper, xtts</th><th>edge</th></tr> <tr><th>`--tradutor`</th><th>m2m100, ollama</th><th>m2m100</th></tr> <tr><th>`--modelo`</th><th>Modelo Ollama</th><th>qwen2.5:14b</th></tr> <tr><th>`--sync`</th><th>none, fit, pad, smart, extend</th><th>smart</th></tr> <tr><th>`--whisper-model`</th><th>tiny, small, medium, large, large-v3</th><th>medium</th></tr> <tr><th>`--qualidade`</th><th>rapido, balanceado, maximo</th><th>balanceado</th></tr> <tr><th>`--voice`</th><th>Voz TTS especifica</th><th>padrao do motor</th></tr> <tr><th>`--diarize`</th><th>Detectar multiplos falantes</th><th>desativado</th></tr> <tr><th>`--clonar-voz`</th><th>Clonar voz original (XTTS)</th><th>desativado</th></tr> <tr><th>`--seed`</th><th>Seed para reproducibilidade</th><th>42</th></tr> <tr><th>`--maxstretch`</th><th>Max stretch do audio</th><th>1.3</th></tr> </table> <h2>Estrutura do Projeto</h2> <pre>
 dublarv5/
 ├── dublar_pro_v4.py          # Pipeline principal (3000+ linhas)
 ├── dublar-pro.sh             # Wrapper CLI
@@ -286,45 +143,58 @@ dublarv5/
 │
 ├── dub_work/                 # Arquivos temporarios (gitignored)
 └── dublado/                  # Videos finais (gitignored)
-</pre>
-<h2>Docker GPU - Notas ARM64</h2>
-<p>Em maquinas ARM64 (como Grace Blackwell), PyTorch via pip instala apenas CPU. A solucao:</p>
-<p>1. <strong>Base image</strong>: <code>nvcr.io/nvidia/pytorch:25.01-py3</code> (ja tem CUDA)</p>
-<p>2. <strong>Flags obrigatorias</strong>: <code>--gpus all --ipc=host --ulimit memlock=-1 --ulimit stack=67108864</code></p>
-<p>3. <strong>Preservar PyTorch NVIDIA</strong>: pacotes como bark, faster-whisper, transformers sao instalados com <code>--no-deps</code> para nao sobrescrever o torch NVIDIA com versao CPU</p>
-<p>4. <strong>Ollama na mesma GPU</strong>: CUDA gerencia memoria automaticamente</p>
-<h2>Troubleshooting</h2>
-<h3>&quot;API offline&quot; no frontend</h3>
-<pre>
+</pre> <h2>Docker GPU - Notas ARM64</h2> <p>Em maquinas ARM64 (como Grace Blackwell), PyTorch via pip instala apenas CPU. A solucao:</p> <p>1. <strong>Base image</strong>: <code>nvcr.io/nvidia/pytorch:25.01-py3</code> (ja tem CUDA)</p> <p>2. <strong>Flags obrigatorias</strong>: <code>--gpus all --ipc=host --ulimit memlock=-1 --ulimit stack=67108864</code></p> <p>3. <strong>Preservar PyTorch NVIDIA</strong>: pacotes como bark, faster-whisper, transformers sao instalados com <code>--no-deps</code> para nao sobrescrever o torch NVIDIA com versao CPU</p> <p>4. <strong>Ollama na mesma GPU</strong>: CUDA gerencia memoria automaticamente</p> <h2>Troubleshooting</h2> <h3>&quot;API offline&quot; no frontend</h3> <pre>
 curl http://localhost:8000/api/health
 # Se falhar, iniciar backend:
 uvicorn api.server:app --host 0.0.0.0 --port 8000
-</pre>
-<h3>PyTorch CPU no Docker</h3>
-<pre>
+</pre> <h3>PyTorch CPU no Docker</h3> <pre>
 docker run --gpus all --entrypoint python dublar-pro:gpu \
   -c &quot;import torch; print(torch.__version__, torch.cuda.is_available())&quot;
 # Esperado: 2.6.0a0+...nv25.01 True
-</pre>
-<h3>Bark muito lento</h3>
-<p>Bark no CPU: ~6s/segmento. Com GPU: ~0.5-1s/segmento.</p>
-<pre>
+</pre> <h3>Bark muito lento</h3> <p>Bark no CPU: ~6s/segmento. Com GPU: ~0.5-1s/segmento.</p> <pre>
 ./dublar-gpu.sh --in video.mp4 --tgt pt --tts bark
-</pre>
-<h3>Ollama nao responde</h3>
-<pre>
+</pre> <h3>Ollama nao responde</h3> <pre>
 curl http://localhost:11434/api/tags
 # Se falhar: ollama serve
-</pre>
-<h2>Hardware Testado</h2>
-<table>
-<tr><th>Componente</th><th>Detalhes</th></tr>
-<tr><th>GPU</th><th>NVIDIA GB10 (Blackwell) - 119.7 GB VRAM, Compute Cap 12.1</th></tr>
-<tr><th>CPU</th><th>ARM64 - 20 cores Cortex-X925/A725</th></tr>
-<tr><th>RAM</th><th>119 GB</th></tr>
-<tr><th>OS</th><th>Ubuntu 24.04 LTS</th></tr>
-</table>
-</div>
-<div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-dublarv4">arckhe-dublarv4</a></div>
-</body>
-</html>
+</pre> <h2>Hardware Testado</h2> <table> <tr><th>Componente</th><th>Detalhes</th></tr> <tr><th>GPU</th><th>NVIDIA GB10 (Blackwell) - 119.7 GB VRAM, Compute Cap 12.1</th></tr> <tr><th>CPU</th><th>ARM64 - 20 cores Cortex-X925/A725</th></tr> <tr><th>RAM</th><th>119 GB</th></tr> <tr><th>OS</th><th>Ubuntu 24.04 LTS</th></tr> </table> </div> <div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-dublarv4">arckhe-dublarv4</a></div> <script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
+    });
+    apply();
+  } catch (err) {}
+})(); </script>
+</body> </html> 
